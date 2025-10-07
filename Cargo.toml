@@ -1,0 +1,14 @@
+[package]
+name = "cxx_fetch"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+env_logger = "0.11.5"
+indicatif = "0.17.9"
+log = "0.4.22"
+reqwest = "0.12.9"
+serde = { version = "1.0.216", features = ["derive"] }
+tokio = { version = "1.42.0", features = ["full"] }
+toml = "0.8.19"
+zip = "2.2.1"
